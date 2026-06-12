@@ -1,0 +1,6 @@
+{
+  "name": "Luxe Commerce",
+  "description": "Experience the pinnacle of curated luxury e-commerce. Explore premium, high-tech collections of timepieces, leather goods, fine jewelry, and accessories with an immersive checkout flow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

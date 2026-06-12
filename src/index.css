@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Syne:wght@400..850&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, Cambria, serif;
+
+  --color-slate-950: #050505;
+  --color-slate-900: #0f0f0f;
+  --color-slate-800: #1f1f1f;
+  --color-slate-705: #222222;
+  --color-slate-700: #2a2a2a;
+  --color-slate-650: #666666;
+  --color-slate-600: #888888;
+  --color-slate-500: #a1a1a1;
+  --color-slate-450: #b1b1b1;
+  --color-slate-400: #cccccc;
+  --color-slate-300: #e2e2e2;
+  --color-slate-200: #f5f5f5;
+  --color-slate-100: #ffffff;
+
+  --color-amber-500: #c5a059;
+  --color-amber-400: #d8b671;
+  --color-amber-600: #a78241;
+}
+
+body {
+  background-color: #050505; /* Black / Onyx Base */
+  color: #f5f5f5;
+}
+
+/* Custom gorgeous gold glow hover effect */
+.glow-gold:hover {
+  box-shadow: 0 8px 40px rgba(197, 160, 89, 0.18);
+  transform: translateY(-4px);
+}
+
+/* Scrollbar customizations */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f1f1f;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2a2a2a;
+}
